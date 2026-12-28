@@ -14,6 +14,10 @@ A Bangla-language interactive quiz project designed to make technology-awareness
 - **Repository:** [github.com/imranbrand/bangla-challenge-lab](https://github.com/imranbrand/bangla-challenge-lab)
 - **Portfolio:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
 
+## Demo Preview
+
+![Existing quiz result screenshot](https://raw.githubusercontent.com/imranbrand/bangla-challenge-lab/main/assets/bangla-challenge-result.png)
+
 ## Contents
 
 - [Overview](#overview)
